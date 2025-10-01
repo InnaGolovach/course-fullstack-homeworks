@@ -1,0 +1,61 @@
+  * {
+      margin: 0px;
+      padding: 0px;
+      box-sizing: border-box;
+  }
+
+  /* Загальні стилі */
+  .container {
+      display: flex;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 2px solid #ccc;
+      gap: 10px;
+  }
+
+  .container__item {
+      width: 200px;
+      height: 50px;
+      background: #8e8d8d;
+  }
+
+  .wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+  }
+
+
+  .big {
+      width: 300px;
+      height: 120px;
+  }
+
+  /* Ряд 1 */
+  .block-1 {
+      justify-content: space-between;
+  }
+
+  /* Ряд 2 */
+  .block-2 {
+      justify-content: flex-end;
+  }
+
+  .margin-left {
+      margin-left: auto;
+  }
+
+  /* Ряд 3 */
+  .margin-right {
+      margin-right: auto;
+  }
+
+  /* Ряд 4 */
+  .block-4 {
+    justify-content: right;
+  }
+
+  /* Ряд 5 */
+ .block-5 {
+    justify-content: center;
+ }
